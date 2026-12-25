@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Mohamed Sedek - Frontend Developer" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d1117,50:1f6feb,100:22d3ee&text=Mohamed%20Sedek&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=Frontend%20Developer%20%7C%20React%20%7C%20Next.js%20%7C%20.NET&descSize=20&descAlignY=57&animation=fadeIn" />
+<img width="100%" alt="Mohamed Sedek - Full-Stack Developer" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d1117,50:1f6feb,100:22d3ee&text=Mohamed%20Sedek&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=Full-Stack%20Developer%20%7C%20React%20%7C%20Next.js%20%7C%20.NET&descSize=20&descAlignY=57&animation=fadeIn" />
 
 <img alt="I build web apps with React and Next.js, and APIs with C# and .NET" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=1F6FEB&center=true&vCenter=true&width=600&lines=I+build+web+apps+with+React+and+Next.js;TypeScript+%7C+Redux+%7C+Tailwind+CSS;APIs+with+C%23+%7C+.NET+%7C+MySQL;Focused+on+better+user+experiences" />
 
@@ -8,9 +8,10 @@
 
 ### 👋 About Me
 
-- 💻 Frontend developer working with **React**, **Next.js** and **TypeScript**
-- 🔧 I also build backends with **C#**, **.NET** and **MySQL**
-- 🚀 I deploy my projects on Vercel, Cloudflare, Hostinger, Plesk and CloudPanel
+- 💻 Full-stack developer, with most of my work so far on the frontend
+- 🎨 Frontend: **React**, **Next.js** and **TypeScript**
+- 🔧 Backend: **C#**, **ASP.NET Core**, **Entity Framework Core** and **MySQL**
+- 🚀 I deploy on Vercel, Cloudflare, Hostinger, Plesk and CloudPanel
 - 📍 Alexandria, Egypt
 
 ---
@@ -19,10 +20,11 @@
 
 <div align="center">
 
-<a href="mailto:Mohamed.sedek31@gmail.com"><img alt="Email" height="48" src="https://skillicons.dev/icons?i=gmail" /></a>
-<!-- LinkedIn: put your username instead of YOUR-USERNAME, then delete this line and the closing line below
-<a href="https://www.linkedin.com/in/YOUR-USERNAME"><img alt="LinkedIn" height="48" src="https://skillicons.dev/icons?i=linkedin" /></a>
--->
+<a href="mailto:mohamed.sedek31@gmail.com"><img alt="Email" height="48" src="https://skillicons.dev/icons?i=gmail" /></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/mohamed-seddek/"><img alt="LinkedIn" height="48" src="https://skillicons.dev/icons?i=linkedin" /></a>
+
+<a href="https://profilems.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Visit_My_Portfolio-1F6FEB?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 
 </div>
 
@@ -34,11 +36,24 @@
 
 **Frontend**
 
-<img alt="React, Next.js, TypeScript, JavaScript, Redux, Tailwind CSS, HTML, CSS, Vite" src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind,html,css,vite" />
+<img alt="React, Next.js, TypeScript, JavaScript, Redux, Tailwind CSS, Bootstrap, HTML, CSS, Vite" src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind,bootstrap,html,css,vite" />
 
-**Backend and tools**
+**Backend**
 
-<img alt="C#, .NET, MySQL, Git, GitHub" src="https://skillicons.dev/icons?i=cs,dotnet,mysql,git,github" />
+<img alt="C#, .NET, MySQL" src="https://skillicons.dev/icons?i=cs,dotnet,mysql" />
+
+<img alt="ASP.NET Core MVC" src="https://img.shields.io/badge/ASP.NET_Core_MVC-512BD4?style=for-the-badge" />
+<img alt="Web API" src="https://img.shields.io/badge/Web_API-512BD4?style=for-the-badge" />
+<img alt="EF Core" src="https://img.shields.io/badge/EF_Core-512BD4?style=for-the-badge" />
+<img alt="SQL Server" src="https://img.shields.io/badge/SQL_Server-512BD4?style=for-the-badge" />
+<img alt="LINQ" src="https://img.shields.io/badge/LINQ-512BD4?style=for-the-badge" />
+<img alt="OOP" src="https://img.shields.io/badge/OOP-512BD4?style=for-the-badge" />
+<img alt="SOLID" src="https://img.shields.io/badge/SOLID-512BD4?style=for-the-badge" />
+<img alt="Design Patterns" src="https://img.shields.io/badge/Design_Patterns-512BD4?style=for-the-badge" />
+
+**Tools**
+
+<img alt="Git, GitHub, Postman, Figma" src="https://skillicons.dev/icons?i=git,github,postman,figma" />
 
 **Hosting and deployment**
 
@@ -52,14 +67,23 @@
 
 ---
 
-### 🚀 Projects
+### 🚀 Featured Projects
 
-| Project | Description | Built with |
-| --- | --- | --- |
-| 🧾 [System Cashier](https://github.com/mohamedsedekmohamed/-System-Cashier) · [Live](https://system-cashier-mu.vercel.app) | Dashboard for sales, orders, products and purchases (team project) | React, TypeScript, Tailwind CSS |
-| 🍔 [Keeto Order](https://github.com/mohamedsedekmohamed/Keeto-Order-) | Restaurant ordering website (team project) | Next.js, TypeScript, Redux |
-| 🛒 [E-commerce API](https://github.com/mohamedsedekmohamed/Ecommerce-API) | Backend for products, categories, orders and accounts (team project) | C#, .NET |
-| 🎬 [Movies](https://github.com/mohamedsedekmohamed/Movies) | Movies website that uses real data | React, Redux |
+| Project | What it is |
+| --- | --- |
+| 💌 [Mazoom](https://www.mazoominvitations.com/) | Electronic invitations with WhatsApp confirmation and QR entry |
+| 📱 [Alnatech](https://alnatech.de/en) | Website for a device repair shop in Germany |
+| 🛒 [E-commerce API](https://github.com/mohamedsedekmohamed/Ecommerce-API) | C# and .NET backend for products, categories, orders and accounts (team project) |
+
+<!-- SPARE PROJECTS (hidden). To show one, move its line into the table above.
+| 🍔 [Food2Go](https://food2go.online/) | Restaurant management platform |
+| 🛵 [Keeto](https://orderfood.keeto.org/) | Online food ordering |
+| 🚌 [KidSero](https://kidsero.com/) | Bus management and tracking system |
+| 📐 [Maths House](https://mathshouse.net/) | Online math courses and exams |
+| 🤝 [VOO](https://voo-hub.com/) | Platform for finding volunteering opportunities |
+| 🧾 [System Cashier](https://github.com/mohamedsedekmohamed/-System-Cashier) | Dashboard for sales, orders, products and purchases (team project) |
+| 🏋️ [MVC GYM](https://github.com/mohamedsedekmohamed/MVCGYM) | Gym management app with ASP.NET Core MVC and EF Core |
+-->
 
 ---
 

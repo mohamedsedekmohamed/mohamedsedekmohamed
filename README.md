@@ -69,20 +69,32 @@
 
 ### 🚀 Featured Projects
 
+#### 🍽️ Restaurant System
+
+A complete restaurant system in two connected apps, built with **React**, **TypeScript** and **Tailwind CSS** (team project).
+
+| App | What it does | Links |
+| --- | --- | --- |
+| 🧾 **Admin Dashboard** | Branches, kitchens, products, recipes, stock, purchases, sales and reports | [Code](https://github.com/mohamedsedekmohamed/-System-Cashier) · [Live](https://super.v60coffee.online) |
+| 💳 **POS** | Cashier screen, tables, shifts, kitchen display, delivery and online menu | [Code](https://github.com/mohamedsedekmohamed/pos-) · [Live](https://v60coffee.online) |
+
+#### 💌 Mazoom
+
+Electronic invitations platform with an admin dashboard, public website and guest pages, built with **Next.js**, **TypeScript** and **Tailwind CSS**.
+
+[Code](https://github.com/mohamedsedekmohamed/new-Mazoom) · [Live](https://mazoominvitations.com)
+
+<!-- SPARE PROJECTS (hidden). To show them, move this whole table above this line.
 | Project | What it is |
 | --- | --- |
-| 💌 [Mazoom](https://www.mazoominvitations.com/) | Electronic invitations with WhatsApp confirmation and QR entry |
-| 📱 [Alnatech](https://alnatech.de/en) | Website for a device repair shop in Germany |
-| 🛒 [E-commerce API](https://github.com/mohamedsedekmohamed/Ecommerce-API) | C# and .NET backend for products, categories, orders and accounts (team project) |
-
-<!-- SPARE PROJECTS (hidden). To show one, move its line into the table above.
 | 🍔 [Food2Go](https://food2go.online/) | Restaurant management platform |
 | 🛵 [Keeto](https://orderfood.keeto.org/) | Online food ordering |
 | 🚌 [KidSero](https://kidsero.com/) | Bus management and tracking system |
 | 📐 [Maths House](https://mathshouse.net/) | Online math courses and exams |
 | 🤝 [VOO](https://voo-hub.com/) | Platform for finding volunteering opportunities |
-| 🧾 [System Cashier](https://github.com/mohamedsedekmohamed/-System-Cashier) | Dashboard for sales, orders, products and purchases (team project) |
 | 🏋️ [MVC GYM](https://github.com/mohamedsedekmohamed/MVCGYM) | Gym management app with ASP.NET Core MVC and EF Core |
+| 📱 [Alnatech](https://alnatech.de/en) | Website for a device repair shop in Germany |
+| 🛒 [E-commerce API](https://github.com/mohamedsedekmohamed/Ecommerce-API) | C# and .NET backend for products, categories, orders and accounts (team project) |
 -->
 
 ---
